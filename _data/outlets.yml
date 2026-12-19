@@ -569,3 +569,12 @@
   color: '#0b6e4f'
   hosts:
   - rte.ie
+- id: wsj
+  name: Wall Street Journal
+  context: US, commercial
+  group: International
+  standing: false
+  letter: W
+  color: '#000000'
+  hosts:
+  - wsj.com
