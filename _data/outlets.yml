@@ -578,3 +578,12 @@
   color: '#000000'
   hosts:
   - wsj.com
+- id: businesstoday
+  name: Business Today
+  context: India, commercial
+  group: International
+  standing: false
+  letter: B
+  color: '#d71920'
+  hosts:
+  - businesstoday.in
