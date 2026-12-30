@@ -587,3 +587,13 @@
   color: '#d71920'
   hosts:
   - businesstoday.in
+- id: cctv
+  name: CCTV
+  context: China, state-owned
+  group: International
+  standing: true
+  letter: C
+  color: '#1d4e9e'
+  hosts:
+  - english.cctv.com
+  - cctv.com
